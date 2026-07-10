@@ -8,12 +8,14 @@ Welcome to my GitHub profile! I'm a passionate developer with experience in mult
 
 - *Languages*:  
   - Python – scripting, automation, data analysis, web backends (Flask, Django).
-  - Java – OOP, backend systems, and Android development.
+  - Java – OOP, backend systems, parallel & distributed programming, and Android development.
   - MIPS – Understanding the basics of Architechture Language and application.
   - SQL – Manipulation of data, data normalization and storage.
   - C – low-level programming, algorithms, scheduling and data structures.
   - F# – Function techniques, Programs by design and Algebraic data types.
-  - TypeScript – modern web development with frameworks like Angular or React
+  - TypeScript – modern web development with frameworks like Angular or React.
+  - JavaScript - modern web development with frameworks like Node.
+  - Haskell - Advanced functional programming techniques, Programs by design.
 
 - *Mobile Development*:  
   - Android Studio (Java/Kotlin)
@@ -46,6 +48,11 @@ Welcome to my GitHub profile! I'm a passionate developer with experience in mult
 ## 🌐 TypeScript Projects
 
 - *Study Timetable builder* – planner web app using TypeScript and react. System development and version control.
+
+---
+## 🌐 JavaScript Projects
+
+- *Consulting Web Application* – Web application used for academic purposes, students booking consultations with lecturers.
 
 ---
 
