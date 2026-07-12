@@ -15,7 +15,8 @@ Welcome to my GitHub profile! I'm a passionate developer with experience in mult
   - F# – Function techniques, Programs by design and Algebraic data types.
   - TypeScript – modern web development with frameworks like Angular or React.
   - JavaScript - modern web development with frameworks like Node.
-  - Haskell - Advanced functional programming techniques, Programs by design.
+  - Haskell - Advanced (typed) functional programming techniques, Programs by design.
+  - Elm - Functional programming techniques, Programs by design.
 
 - *Mobile Development*:  
   - Android Studio (Java/Kotlin)
