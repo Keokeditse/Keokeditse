@@ -25,9 +25,9 @@ Welcome to my GitHub profile! I'm a passionate developer with experience in mult
 
 ## 📱 Android Projects
 
-- *KR-AID* – looks for the closed medical facility based on your location and issue (still in development) 
-- *AstroSlither* – The snake game
-- (In collaboration with [Email](rrothang@gmail.com))
+- *KR-AID* – looks for the closed medical facility based on your location and issue (still in development) (In collaboration with [Email](rrothang@gmail.com))
+- *AstroSlither* – The snake game (In collaboration with [Email](rrothang@gmail.com))
+- *ChatApp* -  Instant Messaging Application (Private)
 
 ---
 
@@ -35,6 +35,7 @@ Welcome to my GitHub profile! I'm a passionate developer with experience in mult
 
 - **KR-AID ** 
 - *WebScraperX* – Custom web scraping utility built-in to KR-AID
+- *Baymax* - HealthCare Service (Private)
 
 ---
 
@@ -54,13 +55,14 @@ Welcome to my GitHub profile! I'm a passionate developer with experience in mult
 ## 🌐 JavaScript Projects
 
 - *Consulting Web Application* – Web application used for academic purposes, students booking consultations with lecturers.
-
+- *Tutoring Web Application* – Web application used for academic purposes, for any candidate who requires my tutoring services.
+- *HealthFlow Web Application* - Web Applicaion Prototype (Private).
 ---
 
 ## Let's Connect!
 
 - [Email](keokeditseo@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/keokeditse-ndala-a15a1a314?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+- [LinkedIn](https://www.linkedin.com/in/keokeditse-ndala-a15a1a314/)
   
 ---
 Thanks for visiting my profile!
