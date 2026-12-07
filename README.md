@@ -4,59 +4,67 @@ Welcome to my GitHub profile! I'm a passionate developer with experience in mult
 
 ---
 
-## 🛠 Skills & Technologies
+## 🎯 What I work on
 
-- *Languages*:  
-  - Python – scripting, automation, data analysis, web backends (Flask, Django).
-  - Java – OOP, backend systems, parallel & distributed programming, and Android development.
-  - MIPS – Understanding the basics of Architechture Language and application.
-  - SQL – Manipulation of data, data normalization and storage.
-  - C – low-level programming, algorithms, scheduling and data structures.
-  - F# – Function techniques, Programs by design and Algebraic data types.
-  - TypeScript – modern web development with frameworks like Angular or React.
-  - JavaScript - modern web development with frameworks like Node.
-  - Haskell - Advanced (typed) functional programming techniques, Programs by design.
-  - Elm - Functional programming techniques, Programs by design.
-
-- *Mobile Development*:  
-  - Android Studio (Java/Kotlin)
+- **Full-stack web development**: real-time, role-based applications
+- **Mobile development**: Android apps in Java/Kotlin
+- **Security**: penetration testing, secure application design, CTF challenges
+- **Parallel and GPU computing**: CUDA and Numba
+- **Functional programming**: Haskell, F# and Elm
+- **Algorithms and graph theory**, which is also my Honours research area
 
 ---
 
-## 📱 Android Projects
+## 🛠 Tools & technologies
 
-- *KR-AID* – looks for the closed medical facility based on your location and issue (still in development) (In collaboration with [Email](rrothang@gmail.com))
-- *AstroSlither* – The snake game (In collaboration with [Email](rrothang@gmail.com))
-- *ChatApp* -  Instant Messaging Application (Private)
-
----
-
-## 💻 Python Projects
-
-- **KR-AID ** 
-- *WebScraperX* – Custom web scraping utility built-in to KR-AID
-- *Baymax* - HealthCare Service (Private)
-
----
-
-## 🔧 Java Projects
-
-- **Sudoku Solver ** – A Java algorithm to solve any n by n sudoku grid. (Current algorithm goes till 16).
-
-- **Software Design ** - A Java web app using Java and Gradle. System development and version control.
+| Area | Tools |
+|---|---|
+| **Languages** | Python, Java, TypeScript, JavaScript, SQL, C, Haskell, F#, Elm, MIPS assembly |
+| **Web** | React, Vite, Node.js, Express, Socket.io, EJS, Flask, Django, HTML/CSS |
+| **Mobile** | Android Studio (Java/Kotlin) |
+| **Data & storage** | SQLite, SQL databases, data normalisation |
+| **Parallel / GPU** | CUDA (C), Numba (Python), parallel and distributed programming in Java |
+| **Security** | Penetration testing, web application security, RBAC, session authentication, audit logging, picoCTF |
+| **Dev tools** | Git, GitHub, Gradle, VS Code (Remote-SSH), Linux, OpenSSH, Tailscale |
+| **Practices** | Agile development, version control, testing, technical documentation |
 
 ---
 
-## 🌐 TypeScript Projects
+## 🚀 Projects
 
-- *Study Timetable builder* – planner web app using TypeScript and react. System development and version control.
+### Web applications
 
----
-## 🌐 JavaScript Projects
+| Project | What it does | Stack | Status |
+|---|---|---|---|
+| **HealthFlow** | Clinic patient-flow system with four role-based portals, a rule-based triage engine, real-time queue updates, a full visit-state machine and atomic concurrency protection | React, Vite, Node.js, Express, Socket.io, SQLite | Prototype (private) |
+| **RUConsulting** | Consultation booking platform with student, lecturer and admin portals, weekly time slots and a booking lifecycle; rebuilt with failed-login lockout, audit logging and input validation | Node.js, Express, EJS | Academic project |
+| **Study Timetable Builder** | Team planner web app built with GitHub version control and agile procedures | TypeScript, React | [add repo link] |
+| **Tutoring Web Application** | Site for learners who want my tutoring services | JavaScript, Node.js | Live use |
 
-- *Consulting Web Application* – Web application used for academic purposes, students booking consultations with lecturers.
-- *Tutoring Web Application* – Web application used for academic purposes, for any candidate who requires my tutoring services.
-- *HealthFlow Web Application* - Web Applicaion Prototype (Private).
+### Mobile and Python
+
+| Project | What it does | Stack | Status |
+|---|---|---|---|
+| **KR-AID** | Android app that finds the closest open medical facility based on your location and issue, built with a teammate | Android (Java/Kotlin), Python | In development |
+| **WebScraperX** | Custom web-scraping utility built into KR-AID | Python | Part of KR-AID |
+| **AstroSlither** | Snake game for Android, built with a teammate | Android (Java) | Complete |
+| **ChatApp** | Instant-messaging application | Android | Private |
+| **Baymax** | Healthcare service | Python | Private |
+| **Age of Enteland** | Tick-based economic simulation game built for a hackathon | Python | Complete |
+
+### Algorithms and systems
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Sudoku-Solver**](https://github.com/Keokeditse/Sudoku-Solver) | Solves n×n Sudoku grids of any size, currently up to 16×16 | Java |
+| [**FunctionalProgramming**](https://github.com/Keokeditse/FunctionalProgramming) | System design using The Elm Architecture | Elm |
+| **Software Design** | Java web application with Gradle and version control | Java, Gradle |
+| **CUDA / GPU practicals** | Parallelisation exercises, including a genomic DNA motif search | C (CUDA), Python (Numba) |
+| [**Astro-Intelligence**](https://github.com/Keokeditse/Astro-Intelligence) | Snake game for Android, built with a teammate | Java |
+| [**tasktoo**](https://github.com/Keokeditse/tasktoo) | Computer Science 3 practical, Software Development & Practices | Java |
+
+*Some projects are private while they are in development.*
+
 ---
 
 ## Let's Connect!
