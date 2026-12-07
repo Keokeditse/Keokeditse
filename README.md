@@ -11,7 +11,7 @@ Welcome to my GitHub profile! I'm a passionate developer with experience in mult
 - **Security**: penetration testing, secure application design, CTF challenges
 - **Parallel and GPU computing**: CUDA and Numba
 - **Functional programming**: Haskell, F# and Elm
-- **Algorithms and graph theory**, which is also my Honours research area
+- **Algorithms and graph theory**, which is also my research area
 
 ---
 
