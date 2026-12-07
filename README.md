@@ -39,7 +39,7 @@ Welcome to my GitHub profile! I'm a passionate developer with experience in mult
 | **HealthFlow** | Clinic patient-flow system with four role-based portals, a rule-based triage engine, real-time queue updates, a full visit-state machine and atomic concurrency protection | React, Vite, Node.js, Express, Socket.io, SQLite | Prototype (private) |
 | **RUConsulting** | Consultation booking platform with student, lecturer and admin portals, weekly time slots and a booking lifecycle; rebuilt with failed-login lockout, audit logging and input validation | Node.js, Express, EJS | Academic project |
 | **Study Timetable Builder** | Team planner web app built with GitHub version control and agile procedures | TypeScript, React | Academic project |
-| **Tutoring Web Application** | Site for learners who want my tutoring services | JavaScript, Node.js | Live use |
+| [**Tutoring Web Application**](https://keokeditse.github.io/Tutoring-Website/) | Site for learners who want my tutoring services | JavaScript, Node.js | Live use |
 
 ### Mobile and Python
 
